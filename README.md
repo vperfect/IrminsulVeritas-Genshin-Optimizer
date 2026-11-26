@@ -1,3 +1,4 @@
+[readme.md](https://github.com/user-attachments/files/35483946/readme.md)
 # IrminsulVeritas — Precision MILP Solver for Genshin (`Ver.7.2.1125`)
 
 > 作者：**[@vperfect](https://github.com/vperfect)** / **Jing Xin INDUSTRIAL CO.** ｜ 官方發布與更新渠道：[https://github.com/vperfect/IrminsulVeritas-Genshin-Optimizer](https://github.com/vperfect/IrminsulVeritas-Genshin-Optimizer)
