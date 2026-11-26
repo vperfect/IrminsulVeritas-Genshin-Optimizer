@@ -1,0 +1,15 @@
+Copyright (c) 2026 vperfect / Jing Xin INDUSTRIAL CO. All rights reserved.
+
+PROPRIETARY SOFTWARE — STRICTLY NO COMMERCIAL USE OR REDISTRIBUTION
+
+This software, its compiled/encrypted binaries, mathematical models, algorithms, and associated files (the "Software") are the exclusive proprietary property of the copyright holder (https://github.com/vperfect/IrminsulVeritas-Genshin-Optimizer).
+
+1. Limited Personal License: You are granted a revocable, non-exclusive, non-transferable license to download and run the Software strictly for your own personal, non-commercial use.
+2. Official Source Only: The Software may ONLY be obtained directly from the official GitHub repository (https://github.com/vperfect/IrminsulVeritas-Genshin-Optimizer). Mirroring, re-uploading, repackaging, or distributing the Software on any third-party platform is strictly prohibited.
+3. Strict Prohibitions: Without explicit prior written authorization from the copyright holder, you are strictly forbidden to:
+   - Use the Software, in whole or in part, for any commercial, business, or revenue-generating purpose.
+   - Decompile, disassemble, reverse engineer, decrypt, bypass security mechanisms, or attempt to derive the source code or core logic of the Software.
+   - Copy, imitate, or create derivative works based on the Software's proprietary design and core logic.
+4. Enforcement: Any unauthorized use, reproduction, reverse engineering, or commercial exploitation constitutes a violation of international copyright laws and will be subject to immediate legal action and claims for damages.
+5. Disclaimer: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIMS OR DAMAGES ARISING FROM THE USE OF THIS SOFTWARE.
+6. Third-Party Components & Game IP Disclaimer: The proprietary restrictions above apply strictly to the original source code, algorithms, and software architecture created by the copyright holder. Third-party open-source components bundled with or used to build the Software (including Python/Tkinter, NumPy, SciPy, Rich, Requests, and Nuitka) remain governed by their respective open-source licenses (see THIRD_PARTY_NOTICES.txt). This Software is an independent, free, non-commercial fan-made calculation tool utilizing publicly available data (such as HoYoWiki) and is NOT affiliated with, endorsed, or sponsored by HoYoverse / Cognosphere Pte. Ltd. All game-related names, trademarks, and data belong to their respective owners.
